@@ -1,0 +1,64 @@
+.paragraph-3 {
+    color: rgb(0, 195, 255);
+
+}
+
+#list-items {
+
+    color: brown;
+}
+
+.coxs-bazar {
+
+    height: 400px;
+    background-image: url(./images/coxsbazar.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#tourist-spot {
+    color: rgb(124, 54, 32);
+    padding: 20px;
+    border-radius: 30px;
+    border: 10px solid rgb(36, 139, 139);
+    border-top: none;
+}
+
+
+.Rangamati {
+
+
+    color: rgb(39, 26, 15);
+    padding: 20px;
+    border-radius: 30px;
+    border: 10px solid palevioletred;
+
+
+    border-top: none;
+}
+
+.article-bangladesh {
+
+    padding: 40px;
+    border-radius: 120px 0px 120px 0px;
+
+    background-color: lightcoral;
+
+    box-shadow: 5px 10px 15px gray;
+
+    margin-bottom: 100px;
+}
+
+.bd-map img {
+    display: block;
+    margin: auto;
+}
+
+.btn {
+    color: white;
+    border: none;
+    background-color: green;
+    border-radius: 10px;
+
+}
